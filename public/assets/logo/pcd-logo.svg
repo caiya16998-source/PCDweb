@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" role="img" aria-label="PCD Global Electronic Components">
+  <!-- IC Chip & Global Circuit Mark -->
+  <g>
+    <!-- Chip pins top & bottom -->
+    <path d="M16 4V9M22 4V9M28 4V9M34 4V9" stroke="#36A9FF" stroke-width="2" stroke-linecap="round"/>
+    <path d="M16 39V44M22 39V44M28 39V44M34 39V44" stroke="#36A9FF" stroke-width="2" stroke-linecap="round"/>
+    <!-- Chip pins left & right -->
+    <path d="M5 15H10M5 21H10M5 27H10M5 33H10" stroke="#36A9FF" stroke-width="2" stroke-linecap="round"/>
+    <path d="M40 15H45M40 21H45M40 27H45M40 33H45" stroke="#1677D2" stroke-width="2" stroke-linecap="round"/>
+    <!-- Chip Body -->
+    <rect x="10" y="9" width="30" height="30" rx="5" fill="#0B1F3A" stroke="#36A9FF" stroke-width="2"/>
+    <!-- Internal Global Circuit Arc & Node -->
+    <circle cx="25" cy="24" r="7.5" stroke="#1677D2" stroke-width="1.8"/>
+    <path d="M17.5 24H32.5M25 16.5V31.5" stroke="#36A9FF" stroke-width="1.4" stroke-linecap="round"/>
+    <circle cx="25" cy="24" r="2.6" fill="#36A9FF"/>
+  </g>
+  <!-- PCD Wordmark (Light for dark backgrounds) -->
+  <text x="56" y="29" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="25" font-weight="800" letter-spacing="2">PCD</text>
+  <text x="57" y="40" fill="#8FB8E8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.6">GLOBAL SUPPLY</text>
+</svg>
